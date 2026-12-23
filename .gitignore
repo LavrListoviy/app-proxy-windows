@@ -1,0 +1,10 @@
+/local/
+/dist/
+*.dpapi
+*.private.json
+profile.json
+.env
+.env.*
+*.log
+*.exe
+*.zip
